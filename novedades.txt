@@ -1,0 +1,3 @@
+• Al volver de una ficha abierta desde Biblioteca, recuperas la sección, la pestaña y la posición de la lista en Ports, Switch y Classic.
+• Ports continúa la instalación al conceder el permiso, aunque haya otras descargas en curso.
+• Al abrir NovaPorts o volver desde segundo plano, se consulta la última versión estable. Solo aparece un aviso si hay una versión más reciente, con sus novedades.

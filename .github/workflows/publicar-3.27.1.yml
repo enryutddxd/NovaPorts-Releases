@@ -1,0 +1,26 @@
+name: Publicar NovaPorts Lab 3.27.1
+on:
+  push:
+    branches: [publicar-3.27.1]
+    paths: ['apk/sha256.txt']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'enryutddxd/NovaPorts-Releases'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verificar y publicar APK firmada
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          file=NovaPorts-Lab-3.27.1-completa.apk
+          cat apk/part-* > "$file"
+          echo "05a53ea8db1eb4c96200e0f0b3ae5ce7ef49628821ae0a084dfa48ef84f7d58f  $file" | sha256sum -c -
+          test "$(gh api repos/$GITHUB_REPOSITORY/releases/latest --jq .tag_name)" = v3.26
+          gh release create v3.27.1 "$file" --target main --title "NovaPorts Lab 3.27.1" --notes-file novedades.txt --latest
