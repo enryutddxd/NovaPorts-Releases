@@ -1,0 +1,1 @@
+Se corrigió la apertura del instalador de Android al terminar la descarga de una actualización. Si sales de NovaPorts mientras se prepara, vuelve a la app para confirmar.
