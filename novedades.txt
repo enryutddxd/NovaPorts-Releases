@@ -1,0 +1,5 @@
+• Biblioteca muestra Instalados, Actualizaciones y Descargas a la vez, incluso mientras avanza la descarga.
+• Se redujeron de nueve a seis los permisos. El catálogo se revisa al abrir la app. Para desinstalar un juego, usa Información de la app.
+• Se desactivaron el descubrimiento local de torrents y la apertura automática de puertos.
+• Incluye la corrección de extracción de archivos 7z y el acceso a la carpeta con pulsación larga o X.
+• Al entrar se comprueba la última versión estable. Solo se muestran novedades si hay una versión más reciente.
